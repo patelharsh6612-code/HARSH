@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D.K Electricals & Motor Winding | Sagar</title>
+  <style>
+    body { margin:0; font-family: Arial, Helvetica, sans-serif; background:#0b1c2d; color:#fff; }
+    header { background:#0b1c2d; padding:40px 20px; text-align:center; }
+    header h1 { font-size:40px; margin:0; }
+    header p { font-size:20px; margin:10px 0 0; color:#f5a623; }
+    section { padding:40px 20px; max-width:1100px; margin:auto; }
+    .services li { margin:10px 0; font-size:18px; }
+    .box { background:#132c45; padding:25px; border-radius:10px; margin-bottom:30px; }
+    .contact { text-align:center; }
+    .contact h2 { color:#f5a623; }
+    footer { background:#081420; text-align:center; padding:20px; font-size:14px; }
+    .highlight { color:#f5a623; font-weight:bold; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>D.K Electricals & Motor Winding</h1>
+  <p>25+ Years of Expertise in Motor Rewinding & Electrical Services</p>
+</header>
+
+<section class="box">
+  <h2>About Us</h2>
+  <p>
+    <strong>D.K Electricals & Motor Winding</strong> is a trusted name in Sagar, Madhya Pradesh,
+    providing professional motor rewinding and electrical repair services for over <span class="highlight">25+ years</span>.
+    We serve industrial, commercial, agricultural, and domestic customers with quality workmanship
+    and premium materials.
+  </p>
+</section>
+
+<section class="box">
+  <h2>Our Services</h2>
+  <ul class="services">
+    <li>Single Phase & Three Phase Motor Rewinding</li>
+    <li>Motor Rewinding up to <span class="highlight">600 HP</span></li>
+    <li>Rotor & Slip Ring Motor Rewinding</li>
+    <li>Submersible Pump Rewinding & Repair</li>
+    <li>Vibrator Motor Repair</li>
+    <li>Industrial & Commercial Motor Services</li>
+    <li>Use of Premium Quality Copper & Insulation Materials</li>
+  </ul>
+</section>
+
+<section class="box">
+  <h2>Why Choose Us?</h2>
+  <ul class="services">
+    <li>25+ Years of Hands-on Experience</li>
+    <li>Skilled & Trusted Technicians</li>
+    <li>Quality Work with Long-Lasting Results</li>
+    <li>Affordable & Transparent Pricing</li>
+    <li>Fast Turnaround Time</li>
+  </ul>
+</section>
+
+<section class="box">
+  <h2>Home / Site Service</h2>
+  <p>
+    ✅ We also provide <span class="highlight">Home Service / On-Site Service</span>.
+    <br/><br/>
+    <strong>Note:</strong> Home service charges <span class="highlight">depend on the type of work, motor capacity, and distance</span>.
+    Please contact us for exact charges and inspection.
+  </p>
+</section>
+
+<section class="box contact">
+  <h2>Contact Us</h2>
+  <p>
+    📞 <strong>Phone:</strong> 8878163592 | 9589400794
+    <br/><br/>
+    📍 <strong>Address:</strong><br/>
+    Near Dimple Petrol Pump,<br/>
+    Old Galla Mandi Road, Tilakganj,<br/>
+    Sagar, Madhya Pradesh
+  </p>
+</section>
+
+<footer>
+  <p>© 2025 D.K Electricals & Motor Winding | Your Trusted Partner for Motor Rewinding</p>
+</footer>
+
+</body>
+</html>
